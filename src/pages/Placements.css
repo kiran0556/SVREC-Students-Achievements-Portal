@@ -1,0 +1,9 @@
+.placements-page { min-height: 100vh; background: #F8FAFC; }
+.placements-content { padding: 72px 0 96px; color: #0B1F3A; }
+.placements-content .section-heading { font-size: clamp(1.75rem,3.5vw,2.25rem); font-weight: 800; color: #0B1F3A; text-align: center; margin: 0 0 12px; letter-spacing: -0.02em; line-height: 1.2; }
+.placements-content .section-subheading { font-size: 1rem; color: #64748B; text-align: center; margin: 0 0 48px; }
+.company-cards-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; }
+.details-panel-wrapper { margin-top: 64px; scroll-margin-top: 88px; }
+@media (max-width: 1024px) { .company-cards-grid { grid-template-columns: repeat(3,1fr); gap: 16px; } }
+@media (max-width: 768px) { .company-cards-grid { grid-template-columns: repeat(2,1fr); gap: 14px; } .placements-content { padding: 56px 0 72px; } .details-panel-wrapper { margin-top: 48px; } }
+@media (max-width: 480px) { .company-cards-grid { grid-template-columns: repeat(2,1fr); gap: 10px; } .placements-content { padding: 40px 0 56px; } }

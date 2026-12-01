@@ -1,0 +1,33 @@
+/* Home Page Styles */
+
+.home-page {
+  min-height: 100vh;
+}
+
+.home-info-section {
+  padding: var(--spacing-3xl) 0;
+  background-color: var(--bg-primary);
+}
+
+.info-content {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.section-heading {
+  font-size: var(--font-size-2xl);
+  line-height: 1.6;
+  color: var(--text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+@media (max-width: 768px) {
+  .section-heading {
+    font-size: var(--font-size-xl);
+  }
+
+  .home-info-section {
+    padding: var(--spacing-2xl) 0;
+  }
+}

@@ -1,0 +1,46 @@
+.leaderboard-page { min-height: 100vh; background: #F8FAFC; }
+.leaderboard-content { padding: 72px 0 96px; }
+.lb-list-header { display: flex; align-items: center; gap: 16px; padding: 10px 28px; margin-bottom: 6px; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #94A3B8; border-bottom: 1px solid #E2E8F0; }
+.lb-col-rank { min-width: 72px; text-align: center; }
+.lb-col-avatar { width: 48px; flex-shrink: 0; }
+.lb-col-student { flex: 3; }
+.lb-col-points, .lb-col-achievements, .lb-col-coding, .lb-col-cgpa { flex: 1; text-align: center; }
+.lb-col-action { width: 18px; }
+.lb-list { background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 4px 24px rgba(11,31,58,0.06); }
+.lb-row { display: flex; align-items: center; gap: 16px; width: 100%; padding: 18px 28px; background: transparent; border: none; border-bottom: 1px solid #F1F5F9; cursor: pointer; text-align: left; font-family: inherit; transition: background 0.15s ease, box-shadow 0.15s ease; position: relative; }
+.lb-row:last-child { border-bottom: none; }
+.lb-row:hover { background: #F0F7FF; box-shadow: inset 3px 0 0 #2563EB; }
+.lb-row:hover .lb-arrow { transform: translateX(4px); color: #2563EB; }
+.lb-row--rank-1 { box-shadow: inset 4px 0 0 #F59E0B; background: linear-gradient(90deg,#FFFBF0 0%,#FFFFFF 60%); }
+.lb-row--rank-2 { box-shadow: inset 4px 0 0 #94A3B8; background: linear-gradient(90deg,#F8FAFC 0%,#FFFFFF 60%); }
+.lb-row--rank-3 { box-shadow: inset 4px 0 0 #EA580C; background: linear-gradient(90deg,#FFF7F0 0%,#FFFFFF 60%); }
+.lb-row--rank-1:hover { background: linear-gradient(90deg,#FEF3C7 0%,#F0F7FF 60%); box-shadow: inset 4px 0 0 #F59E0B; }
+.lb-row--rank-2:hover { background: linear-gradient(90deg,#F1F5F9 0%,#F0F7FF 60%); box-shadow: inset 4px 0 0 #94A3B8; }
+.lb-row--rank-3:hover { background: linear-gradient(90deg,#FFEDD5 0%,#F0F7FF 60%); box-shadow: inset 4px 0 0 #EA580C; }
+.lb-rank-badge { min-width: 72px; text-align: center; font-size: 1.5rem; font-weight: 900; line-height: 1; flex-shrink: 0; }
+.lb-rank-badge--1, .lb-rank-badge--2, .lb-rank-badge--3 { font-size: 1.75rem; }
+.lb-rank-badge--4 { font-size: 1.1rem; color: #64748B; background: #F1F5F9; border-radius: 10px; padding: 6px 12px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #E2E8F0; }
+.lb-avatar-wrap { width: 48px; height: 48px; border-radius: 50%; overflow: hidden; flex-shrink: 0; border: 2px solid #E2E8F0; }
+.lb-avatar { width: 100%; height: 100%; object-fit: cover; }
+.lb-student-info { flex: 3; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.lb-name { font-size: 0.98rem; font-weight: 700; color: #0B1F3A; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lb-dept { font-size: 0.74rem; color: #64748B; }
+.lb-metric { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; text-align: center; }
+.lb-metric-value { font-size: 0.98rem; font-weight: 700; color: #0B1F3A; line-height: 1; }
+.lb-metric-value--gold { color: #D97706; }
+.lb-metric-value--blue { color: #2563EB; }
+.lb-metric-label { font-size: 0.6rem; color: #94A3B8; text-transform: uppercase; letter-spacing: 0.06em; }
+.lb-arrow { color: #CBD5E1; flex-shrink: 0; transition: transform 0.2s ease, color 0.2s ease; }
+.lb-note { margin-top: 20px; text-align: center; font-size: 0.78rem; color: #94A3B8; }
+@media (max-width: 900px) {
+  .lb-col-coding, .lb-col-cgpa { display: none; }
+  .lb-metric:nth-child(6), .lb-metric:nth-child(7) { display: none; }
+  .lb-row { padding: 16px 20px; }
+}
+@media (max-width: 640px) {
+  .lb-list-header { display: none; }
+  .lb-col-achievements { display: none; }
+  .lb-metric:nth-child(5) { display: none; }
+  .lb-row { padding: 14px 16px; gap: 12px; }
+  .lb-rank-badge { min-width: 40px; }
+}

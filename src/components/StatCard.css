@@ -1,0 +1,55 @@
+/* StatCard Component Styles */
+
+.stat-card-component {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-base);
+  border: 1px solid var(--border-light);
+}
+
+.stat-card-component:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-xl);
+}
+
+.stat-card-icon {
+  font-size: var(--font-size-4xl);
+  color: var(--accent-color, var(--primary-blue));
+}
+
+.stat-card-content {
+  flex: 1;
+}
+
+.stat-card-number {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.stat-card-label {
+  font-size: var(--font-size-base);
+  color: var(--text-secondary);
+  font-weight: var(--font-weight-medium);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .stat-card-component {
+    padding: var(--spacing-lg);
+  }
+
+  .stat-card-icon {
+    font-size: var(--font-size-3xl);
+  }
+
+  .stat-card-number {
+    font-size: var(--font-size-2xl);
+  }
+}

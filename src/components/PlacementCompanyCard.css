@@ -1,0 +1,89 @@
+/* PlacementCompanyCard — premium company selection card */
+.pcc-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
+  background: #FFFFFF;
+  border: 1.5px solid #E2E8F0;
+  border-radius: 16px;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+  appearance: none;
+  -webkit-appearance: none;
+  font-family: inherit;
+  outline: none;
+  width: 100%;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(11,31,58,0.06);
+  min-height: 220px;
+}
+.pcc-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(37,99,235,0.12);
+  border-color: #2563EB;
+}
+.pcc-card:focus-visible { outline: 2px solid #2563EB; outline-offset: 3px; }
+.pcc-card--selected {
+  border: 2px solid #2563EB;
+  background: linear-gradient(145deg,#EFF6FF 0%,#FFFFFF 100%);
+  box-shadow: 0 0 0 4px rgba(37,99,235,0.12), 0 12px 28px rgba(37,99,235,0.10);
+}
+.pcc-card--selected:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 0 4px rgba(37,99,235,0.16), 0 16px 36px rgba(37,99,235,0.14);
+}
+
+/* Brand accent top bar — rendered as inline style from JS */
+.pcc-brand-bar { height: 4px; width: 100%; flex-shrink: 0; }
+
+/* Card inner */
+.pcc-inner { padding: 24px 20px 16px; display: flex; flex-direction: column; align-items: center; gap: 12px; flex: 1; width: 100%; }
+
+.pcc-selected-badge {
+  position: absolute; top: 12px; right: 12px;
+  width: 22px; height: 22px; background: #2563EB; color: #fff;
+  font-size: 12px; font-weight: 700; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.pcc-tier {
+  position: absolute; top: 12px; left: 12px;
+  font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 3px 8px; border-radius: 999px;
+}
+.pcc-tier--product { background: #FEF3C7; color: #92400E; border: 1px solid #FDE68A; }
+.pcc-tier--service { background: #EEF2FF; color: #4338CA; border: 1px solid #C7D2FE; }
+
+.pcc-logo {
+  width: 72px; height: 72px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem; font-weight: 800; color: #fff;
+  flex-shrink: 0; box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+  letter-spacing: -0.02em;
+  transition: transform 0.2s ease;
+}
+.pcc-card:hover .pcc-logo { transform: scale(1.06); }
+
+.pcc-name { font-size: 1rem; font-weight: 700; color: #0B1F3A; margin: 0; line-height: 1.25; }
+
+.pcc-stats { display: flex; flex-direction: column; gap: 4px; width: 100%; }
+.pcc-students { font-size: 0.8rem; color: #64748B; margin: 0; }
+.pcc-students-count { font-size: 1rem; font-weight: 700; color: #0B1F3A; }
+.pcc-package { font-size: 0.8rem; color: #64748B; margin: 0; }
+.pcc-package-value { font-weight: 700; color: #D97706; }
+
+/* Card footer strip */
+.pcc-footer {
+  padding: 10px 20px;
+  border-top: 1px solid #F1F5F9;
+  background: #F8FAFC;
+  width: 100%;
+  text-align: center;
+}
+.pcc-footer-text { font-size: 0.73rem; color: #94A3B8; font-weight: 600; }
+.pcc-card--selected .pcc-footer { background: #EFF6FF; border-color: #BFDBFE; }
+.pcc-card--selected .pcc-footer-text { color: #2563EB; }

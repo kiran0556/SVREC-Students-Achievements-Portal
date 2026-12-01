@@ -1,0 +1,21 @@
+.internships-page { min-height: 100vh; background: #F8FAFC; }
+.internships-content { padding: 72px 0 96px; }
+.internships-list-header {
+  display: flex; align-items: center; gap: 20px; padding: 10px 24px; margin-bottom: 4px;
+  font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #94A3B8;
+  border-bottom: 1px solid #E2E8F0;
+}
+.list-col-num  { min-width: 36px; }
+.list-col-avatar { width: 48px; flex-shrink: 0; }
+.list-col-student { flex: 2; }
+.list-col-company { flex: 2; }
+.list-col-dur  { flex: 1; text-align: right; }
+.list-col-action { width: 18px; flex-shrink: 0; }
+.internships-list {
+  background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 16px; overflow: hidden;
+  box-shadow: 0 4px 24px rgba(11,31,58,0.05);
+}
+@media (max-width: 600px) {
+  .list-col-company, .list-col-dur { display: none; }
+  .internships-list-header { gap: 12px; padding: 8px 14px; }
+}

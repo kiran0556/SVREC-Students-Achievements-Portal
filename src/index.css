@@ -1,0 +1,9 @@
+/* SVREC Student Achievement Portal - Root Styles */
+@import './styles/variables.css';
+@import './styles/global.css';
+@import './styles/responsive.css';
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

@@ -1,0 +1,158 @@
+.im-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  z-index: 1000;
+  padding: 80px 20px 20px;
+  overflow-y: auto;
+  animation: imFadeIn 0.2s ease;
+}
+
+@keyframes imFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.im-card {
+  position: relative;
+  background: #0F1E35;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 720px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: imSlideIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  scrollbar-width: thin;
+}
+
+@keyframes imSlideIn {
+  from { opacity: 0; transform: scale(0.92) translateY(20px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.im-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: rgba(255,255,255,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.im-close:hover { background: rgba(255,255,255,0.15); color: #fff; }
+
+.im-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  margin-bottom: 28px;
+}
+
+.im-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 3px solid rgba(59,130,246,0.4);
+}
+
+.im-header-info { display: flex; flex-direction: column; gap: 6px; }
+.im-name { font-size: 1.5rem; font-weight: 800; color: #fff; margin: 0; }
+.im-dept { font-size: 0.85rem; color: rgba(255,255,255,0.55); margin: 0; }
+.im-company-badge {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 5px 14px;
+  background: rgba(59,130,246,0.1);
+  border: 1px solid rgba(59,130,246,0.2);
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #93C5FD;
+  width: fit-content;
+}
+
+.im-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.im-info-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: rgba(255,255,255,0.45);
+}
+.im-info-label { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.im-info-value { font-size: 0.9rem; font-weight: 600; color: #ffffff; }
+.im-info-value--gold { color: #FCD34D; }
+
+.im-section { margin-bottom: 24px; }
+.im-section-title {
+  font-size: 0.75rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.1em; color: rgba(255,255,255,0.45); margin: 0 0 12px;
+}
+
+.im-tech-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+.im-tech-badge {
+  padding: 5px 12px; background: rgba(59,130,246,0.1);
+  border: 1px solid rgba(59,130,246,0.2); border-radius: 999px;
+  font-size: 0.8rem; font-weight: 500; color: #93C5FD;
+}
+
+.im-responsibilities {
+  list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px;
+}
+.im-responsibilities li {
+  padding-left: 20px; position: relative;
+  font-size: 0.88rem; color: rgba(255,255,255,0.75); line-height: 1.5;
+}
+.im-responsibilities li::before {
+  content: '▸'; position: absolute; left: 0; color: #3B82F6;
+}
+
+.im-experience-text {
+  font-size: 0.9rem; color: rgba(255,255,255,0.72); line-height: 1.7;
+  background: rgba(255,255,255,0.03); border-radius: 10px; padding: 16px 18px; margin: 0;
+  border-left: 3px solid rgba(59,130,246,0.4);
+}
+
+.im-outcome-box {
+  display: flex; gap: 14px; align-items: flex-start;
+  background: rgba(245,158,11,0.08);
+  border: 1px solid rgba(245,158,11,0.2);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-top: 8px;
+}
+.im-outcome-icon { color: #FCD34D; flex-shrink: 0; margin-top: 2px; }
+.im-outcome-label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #FCD34D; margin: 0 0 4px; }
+.im-outcome-text { font-size: 0.88rem; color: rgba(255,255,255,0.8); margin: 0; line-height: 1.6; }
+
+@media (max-width: 600px) {
+  .im-card { padding: 24px 16px; }
+  .im-grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .im-header { flex-direction: column; }
+}

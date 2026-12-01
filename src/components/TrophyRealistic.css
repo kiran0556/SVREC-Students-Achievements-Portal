@@ -1,0 +1,312 @@
+/* Realistic Gold Trophy with Metallic Effects */
+
+.trophy-realistic {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform-style: preserve-3d;
+}
+
+/* Trophy Cup */
+.trophy-cup {
+  position: relative;
+  width: 280px;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 3;
+}
+
+.cup-top {
+  width: 320px;
+  height: 40px;
+  background: linear-gradient(180deg, 
+    #FFE17B 0%, 
+    #F4B942 15%, 
+    #D4941F 50%, 
+    #B8831C 85%, 
+    #8B6914 100%
+  );
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  box-shadow: 
+    inset 0 -8px 15px rgba(0, 0, 0, 0.3),
+    inset 0 3px 10px rgba(255, 255, 255, 0.5),
+    0 4px 15px rgba(244, 185, 66, 0.6);
+  border: 2px solid rgba(255, 235, 123, 0.4);
+  position: relative;
+}
+
+.cup-top::after {
+  content: '';
+  position: absolute;
+  top: 5px;
+  left: 10%;
+  width: 30%;
+  height: 12px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.8), transparent);
+  border-radius: 50%;
+  filter: blur(3px);
+}
+
+.cup-body {
+  position: relative;
+  width: 280px;
+  height: 240px;
+  background: linear-gradient(135deg, 
+    #FFE17B 0%, 
+    #F4B942 10%,
+    #EAA420 25%, 
+    #D4941F 40%,
+    #C8881D 50%,
+    #D4941F 60%,
+    #EAA420 75%,
+    #F4B942 90%,
+    #FFE17B 100%
+  );
+  border-radius: 45% 45% 35% 35% / 20% 20% 40% 40%;
+  box-shadow: 
+    inset -20px 0 40px rgba(0, 0, 0, 0.4),
+    inset 20px 0 40px rgba(255, 255, 255, 0.3),
+    inset 0 -30px 50px rgba(0, 0, 0, 0.3),
+    0 20px 60px rgba(244, 185, 66, 0.7),
+    0 40px 100px rgba(0, 0, 0, 0.5);
+  border: 3px solid rgba(255, 235, 123, 0.3);
+  overflow: hidden;
+}
+
+/* Left Shine - Metallic Effect */
+.cup-shine-left {
+  position: absolute;
+  left: 15%;
+  top: 10%;
+  width: 25%;
+  height: 75%;
+  background: linear-gradient(180deg, 
+    rgba(255, 255, 255, 0.7) 0%,
+    rgba(255, 255, 255, 0.4) 20%,
+    rgba(255, 235, 123, 0.3) 40%,
+    transparent 100%
+  );
+  border-radius: 50% 0 0 50% / 40% 0 0 60%;
+  filter: blur(2px);
+  transform: skewY(-2deg);
+}
+
+/* Right Shine - Metallic Effect */
+.cup-shine-right {
+  position: absolute;
+  right: 18%;
+  top: 15%;
+  width: 18%;
+  height: 65%;
+  background: linear-gradient(180deg, 
+    rgba(139, 105, 20, 0.6) 0%,
+    rgba(184, 131, 28, 0.5) 30%,
+    rgba(139, 105, 20, 0.4) 70%,
+    transparent 100%
+  );
+  border-radius: 0 50% 50% 0 / 0 30% 50% 0;
+  filter: blur(3px);
+}
+
+/* Central Highlight */
+.cup-highlight {
+  position: absolute;
+  left: 50%;
+  top: 20%;
+  transform: translateX(-50%);
+  width: 40%;
+  height: 50%;
+  background: radial-gradient(ellipse at center, 
+    rgba(255, 255, 255, 0.4) 0%,
+    rgba(255, 235, 123, 0.3) 20%,
+    transparent 60%
+  );
+  border-radius: 50%;
+  filter: blur(8px);
+}
+
+.cup-base {
+  width: 320px;
+  height: 35px;
+  background: linear-gradient(180deg, 
+    #8B6914 0%, 
+    #B8831C 25%, 
+    #D4941F 50%, 
+    #B8831C 75%, 
+    #8B6914 100%
+  );
+  border-radius: 0 0 50% 50% / 0 0 100% 100%;
+  box-shadow: 
+    inset 0 8px 15px rgba(0, 0, 0, 0.4),
+    inset 0 -3px 8px rgba(255, 255, 255, 0.3),
+    0 8px 25px rgba(0, 0, 0, 0.4);
+  border: 2px solid rgba(139, 105, 20, 0.6);
+  margin-top: -5px;
+}
+
+/* Trophy Handles */
+.trophy-handle {
+  position: absolute;
+  top: 80px;
+  width: 80px;
+  height: 140px;
+  background: linear-gradient(90deg, 
+    #8B6914 0%, 
+    #B8831C 20%, 
+    #D4941F 40%,
+    #F4B942 50%,
+    #D4941F 60%,
+    #B8831C 80%, 
+    #8B6914 100%
+  );
+  border-radius: 50%;
+  box-shadow: 
+    inset 0 0 15px rgba(0, 0, 0, 0.4),
+    0 10px 30px rgba(0, 0, 0, 0.4);
+  z-index: 2;
+}
+
+.trophy-handle::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 55px;
+  height: 110px;
+  background: #0A1628;
+  border-radius: 50%;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+.trophy-handle::after {
+  content: '';
+  position: absolute;
+  top: 15%;
+  left: 20%;
+  width: 25px;
+  height: 60px;
+  background: linear-gradient(180deg, 
+    rgba(255, 255, 255, 0.4) 0%, 
+    transparent 100%
+  );
+  border-radius: 50%;
+  filter: blur(3px);
+}
+
+.trophy-handle-left {
+  left: -50px;
+}
+
+.trophy-handle-right {
+  right: -50px;
+  transform: scaleX(-1);
+}
+
+/* Trophy Stand */
+.trophy-stand {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -10px;
+  z-index: 1;
+}
+
+.stand-tier-1 {
+  width: 180px;
+  height: 30px;
+  background: linear-gradient(180deg, 
+    #B8831C 0%, 
+    #D4941F 50%, 
+    #8B6914 100%
+  );
+  border-radius: 8px;
+  box-shadow: 
+    inset 0 3px 8px rgba(255, 255, 255, 0.3),
+    inset 0 -3px 8px rgba(0, 0, 0, 0.4),
+    0 5px 15px rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(139, 105, 20, 0.5);
+}
+
+.stand-tier-2 {
+  width: 220px;
+  height: 35px;
+  background: linear-gradient(180deg, 
+    #8B6914 0%, 
+    #B8831C 30%, 
+    #D4941F 50%, 
+    #B8831C 70%, 
+    #8B6914 100%
+  );
+  border-radius: 10px;
+  box-shadow: 
+    inset 0 3px 10px rgba(255, 255, 255, 0.2),
+    inset 0 -3px 10px rgba(0, 0, 0, 0.5),
+    0 6px 20px rgba(0, 0, 0, 0.4);
+  margin-top: 5px;
+  border: 2px solid rgba(139, 105, 20, 0.5);
+}
+
+.stand-tier-3 {
+  width: 260px;
+  height: 40px;
+  background: linear-gradient(180deg, 
+    #8B6914 0%, 
+    #B8831C 25%, 
+    #D4941F 50%, 
+    #B8831C 75%, 
+    #8B6914 100%
+  );
+  border-radius: 12px;
+  box-shadow: 
+    inset 0 3px 12px rgba(255, 255, 255, 0.25),
+    inset 0 -3px 12px rgba(0, 0, 0, 0.5),
+    0 8px 25px rgba(0, 0, 0, 0.4);
+  margin-top: 5px;
+  border: 2px solid rgba(139, 105, 20, 0.5);
+}
+
+.stand-base {
+  width: 300px;
+  height: 50px;
+  background: linear-gradient(180deg, 
+    #6B520F 0%, 
+    #8B6914 30%, 
+    #B8831C 50%, 
+    #8B6914 70%, 
+    #6B520F 100%
+  );
+  border-radius: 15px;
+  box-shadow: 
+    inset 0 4px 15px rgba(255, 255, 255, 0.2),
+    inset 0 -4px 15px rgba(0, 0, 0, 0.6),
+    0 12px 40px rgba(0, 0, 0, 0.6);
+  margin-top: 5px;
+  border: 3px solid rgba(107, 82, 15, 0.7);
+}
+
+/* Add shine effects to stand */
+.stand-tier-1::after,
+.stand-tier-2::after,
+.stand-tier-3::after,
+.stand-base::after {
+  content: '';
+  position: absolute;
+  top: 20%;
+  left: 15%;
+  width: 35%;
+  height: 40%;
+  background: linear-gradient(90deg, 
+    rgba(255, 255, 255, 0.3), 
+    transparent
+  );
+  border-radius: 50%;
+  filter: blur(2px);
+}
